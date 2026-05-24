@@ -1,0 +1,8 @@
+Repositorio:
+El repositorio es el lugar que almacena toda la información del proyecto, en el cual se pueden consultar el historial de cambios realizados y además modificarlos. También puede ser local, es decir, esta en la computadora o el celular, o remoto, presente en un servidor como GitHub. Por lo tanto, es una parte fundamental al realizar proyectos, ya que lleva registro de todo lo que se hace.
+
+Commit: 
+El commit es el registro de cambios realizados en un proyecto, el cual se hace con una "fotografía" que captura el estado actual de todos los archivos que están presentes en este. Además, estos contienen lo cambios realizados y proporciona información sobre quien los hizo, recopilándola y haciendo una línea de tiempo. Cabe resaltar que, sin ellos, sería muy difícil saber qué parte del contenido se cambió o se añadió, por lo que siempre es recomendable utilizarlos.
+
+Push: 
+El push es la acción de enviar commits desde el repositorio local al remoto para actualizarlo. Debido a esto, podríamos decir que si no se hace push los commits no tendrían mayor utilidad, ya que los cambios no estarían disponibles en el servidor remoto. Por lo tanto, para tener siempre el repositorio organizado y actualizado es necesario hacer siempre el push.
